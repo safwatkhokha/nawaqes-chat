@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+dist/
+data/
+uploads/
+*.log
+
+# Environment
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+coverage/
+
+# Temp
+*.tmp
+*.bak
